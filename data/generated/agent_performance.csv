@@ -1,0 +1,13 @@
+phase,domain,productivity_index,fte_total,fte_saved,aht_before_min,aht_after_min,aht_reduction_pct
+Phase1_2025H1,CX,1.35,73,10,46.3,12.7,72.6
+Phase1_2025H1,Finance,1.21,40,6,15.0,10.0,33.3
+Phase1_2025H1,AutoBE,1.28,55,8,30.0,18.0,40.0
+Phase1_2025H1,AutoView,1.15,28,4,20.0,14.0,30.0
+Phase2_2025H2,CX,1.76,73,14,46.3,9.77,78.9
+Phase2_2025H2,Finance,1.57,40,7,15.0,7.69,48.7
+Phase2_2025H2,AutoBE,1.66,55,10,30.0,13.85,53.8
+Phase2_2025H2,AutoView,1.49,28,5,20.0,10.77,46.2
+Phase3_2026H1,CX,2.16,73,17,46.3,7.94,82.9
+Phase3_2026H1,Finance,1.94,40,9,15.0,6.25,58.3
+Phase3_2026H1,AutoBE,2.05,55,13,30.0,11.25,62.5
+Phase3_2026H1,AutoView,1.84,28,6,20.0,8.75,56.2
